@@ -1,7 +1,7 @@
 {
   "version": "1.0.2",
-  "build": 3,
-  "url": "https://raw.githubusercontent.com/onekevinc/Power-Updater/refs/heads/main/firmware/power-relay-d1mini-v1.0.2-b3.bin",
-  "md5": "63fd42093f2e74157ab656be31d3b2b2",
-  "sha256": "fe7a20f897c6700a007292ff02fbd894064522dec6d5976cfd99abaecf221076"
+  "build": 4,
+  "url": "https://raw.githubusercontent.com/onekevinc/Power-Updater/refs/heads/main/firmware/power-relay-d1mini-v1.0.2-b4.bin",
+  "md5": "dd01222964e334de7097c513bfe2f9c0",
+  "sha256": "580430ecc6ba3a72af083614c02ccff5f472cf3913372c859c43a50c125c80c7"
 }
